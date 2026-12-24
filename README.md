@@ -44,6 +44,8 @@ python3 scripts/character.py build examples/male_student.json --out characters
 
 ## Licence
 
+This skill: MIT License, Copyright (c) 2026 RAJPNARIYA (`LICENSE`).
+
 Base models and motion capture: Microsoft Rocketbox, MIT License, Copyright (c) 2020 Microsoft (`assets/LICENSE-Rocketbox-MIT.md`). Keep that notice with any character file you pass on.
 
 ## Install as a Claude skill
