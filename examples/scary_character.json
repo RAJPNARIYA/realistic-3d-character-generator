@@ -1,0 +1,45 @@
+{
+ "name": "The Warden",
+ "gender": "male",
+ "age": 58,
+ "role": "security",
+ "body_type": "slim",
+ "height_cm": 188,
+ "skin_tone": "pale",
+ "hair": {
+  "style": "senior_short",
+  "color": "grey"
+ },
+ "accessories": [],
+ "personality": "sinister",
+ "look": "scary",
+ "gestures": {
+  "package": "custom",
+  "add": [
+   "idle",
+   "walk",
+   "look_around",
+   "point",
+   "angry",
+   "laughing"
+  ]
+ },
+ "custom_gestures": {
+  "stare": {
+   "label": "Sinister stare",
+   "category": "Emotion",
+   "about": "Stands still and smiles",
+   "kind": "mocap",
+   "source": "m_idle_neutral_01",
+   "start": 1,
+   "end": 7,
+   "loop": true,
+   "face": "sinister",
+   "posture": {
+    "slump": 3,
+    "head": 12
+   },
+   "blink_at": []
+  }
+ }
+}

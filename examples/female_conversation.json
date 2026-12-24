@@ -1,0 +1,41 @@
+{
+ "name": "Ananya",
+ "gender": "female",
+ "age": 25,
+ "role": "teacher",
+ "body_type": "slim",
+ "height_cm": 165,
+ "skin_tone": "wheatish",
+ "hair": {
+  "style": "long_straight",
+  "color": "dark_brown"
+ },
+ "outfit": {
+  "top": {
+   "item": "tshirt",
+   "color": "maroon"
+  },
+  "bottom": {
+   "item": "jeans"
+  },
+  "shoes": {
+   "item": "sneakers"
+  }
+ },
+ "accessories": [
+  "round_glasses"
+ ],
+ "personality": "confident",
+ "gestures": [
+  "idle",
+  "talk",
+  "lip_sync",
+  "hand_talk",
+  "point",
+  "listen",
+  "explain",
+  "think",
+  "cross_arms",
+  "nod"
+ ]
+}

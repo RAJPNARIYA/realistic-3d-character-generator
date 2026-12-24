@@ -1,0 +1,33 @@
+{
+ "skin_tones": {"fair": "#edc6ab", "light": "#dfb08f", "wheatish": "#cc9a70", "medium_brown": "#b87951", "brown": "#a0653f", "dark_brown": "#7f4c30", "deep": "#5a3524", "pale": "#e9d3c6"},
+ "hair_colors": {"black": "#14100e", "dark_brown": "#2c1b12", "brown": "#4f3220", "light_brown": "#7a5636", "auburn": "#5c2818", "blonde": "#b8935a", "grey": "#7d7a78", "silver": "#b9b7b5", "white": "#dcdad6", "red": "#7b2c14"},
+ "eye_colors": {"dark_brown": "#3b2416", "brown": "#5a371d", "hazel": "#6f5a2e", "green": "#4f6b45", "blue": "#4b6d8d", "grey": "#76828a", "black": "#1a120d", "pale": "#c9d2d6", "red": "#8e1f17"},
+ "cloth_colors": {"white": "#f1f0ec", "black": "#1b1b1e", "charcoal": "#36383d", "grey": "#85878b", "navy": "#23304f", "blue": "#2f5f9e", "sky_blue": "#8fb8dc", "denim": "#456487", "teal": "#147d83", "green": "#3c6b45", "olive": "#5d5f3a", "khaki": "#9c8a63", "beige": "#bba88a", "brown": "#5b402d", "maroon": "#6c2b38", "red": "#a8262b", "mustard": "#e0a030", "yellow": "#e3c23f", "orange": "#cc6a2b", "pink": "#d58fa5", "lavender": "#8c7cc8", "purple": "#5c3f86"},
+ "body_types": {"slim": "Narrow build", "average": "Unchanged proportions", "athletic": "Slim with firmer arms", "muscular": "Broad chest and arms", "stocky": "Solid, fuller middle", "heavy": "Large build"},
+ "visual_styles": {"photorealistic": "Full photographed skin detail", "semi_realistic": "Slightly smoothed skin", "stylized_realistic": "Clean, painterly skin with real proportions"},
+ "personalities": {
+  "friendly": {"about": "Open, light smile", "face": {"relaxed": 0.6}, "slump": 0, "head": 0}, "confident": {"about": "Upright, half smile", "face": {"confident": 0.6}, "slump": -5, "head": -2},
+  "shy": {"about": "Head lowered, small smile", "face": {"nervous": 0.35}, "slump": 5, "head": 9}, "aggressive": {"about": "Chin down, hard brow", "face": {"angry": 0.5}, "slump": 1, "head": 6},
+  "nervous": {"about": "Tense brow, slightly hunched", "face": {"nervous": 0.7}, "slump": 5, "head": 3}, "calm": {"about": "Neutral and still", "face": {"neutral": 0.6}, "slump": 0, "head": 0},
+  "serious": {"about": "Neutral, focused brow", "face": {"focused": 0.6}, "slump": -2, "head": 0}, "sad": {"about": "Low energy, lowered head", "face": {"sad": 0.4}, "slump": 7, "head": 9}, "sinister": {"about": "Fixed stare and a thin smile", "face": {"sinister": 0.55}, "slump": 2, "head": 8}},
+ "looks": {
+  "scary": {"about": "Pale skin, sunken eyes, pale irises", "makeup": {"orbit": 1.0, "pallor": 0.75, "lips": "#5a3a3c"}, "eyes": "pale", "face": {"cheeks": -0.8, "jaw": -0.3, "brow_ridge": 0.8}},
+  "tired": {"about": "Shadowed eyes", "makeup": {"orbit": 0.45, "pallor": 0.15}}, "ghostly": {"about": "Washed-out skin and grey lips", "makeup": {"orbit": 0.6, "pallor": 1.0, "lips": "#8a7f86"}, "eyes": "grey"}},
+ "face_sliders": {"jaw": "narrow -1 .. wide 1", "cheeks": "hollow -1 .. full 1", "chin": "short -1 .. long 1", "nose": "narrow -1 .. wide 1", "lips": "thin -1 .. full 1", "brow_ridge": "flat -1 .. strong 1"},
+ "face_words": {"narrow": -0.6, "wide": 0.6, "strong": 0.7, "soft": -0.4, "hollow": -0.7, "full": 0.6, "thin": -0.6, "short": -0.5, "long": 0.5, "small": -0.5, "large": 0.5, "sharp": -0.5, "round": 0.5, "average": 0},
+ "accessories": {"backpack": "Charcoal school backpack with fitted straps", "round_glasses": "Thin round frames", "glasses": "Rectangular frames", "sunglasses": "Dark lenses"},
+ "roles": {
+  "student": {"male": {"top": {"item": "tshirt", "color": "white"}, "bottom": "jeans", "shoes": {"item": "sneakers", "color": "white"}}, "female": {"top": {"item": "tshirt", "color": "teal"}, "bottom": "jeans", "shoes": {"item": "sneakers", "color": "white"}}, "accessories": ["backpack"]},
+  "teacher": {"male": {"top": {"item": "shirt", "color": "sky_blue"}, "bottom": {"item": "trousers", "color": "charcoal"}, "shoes": "formal"}, "female": {"top": "cardigan", "bottom": "trousers", "shoes": "flats"}, "accessories": ["glasses"]},
+  "businessman": {"any": {}, "male": {"top": "suit", "bottom": "suit", "shoes": "formal"}, "female": {"top": "suit", "bottom": "suit", "shoes": "formal"}},
+  "businesswoman": {"male": {"top": "suit", "bottom": "suit", "shoes": "formal"}, "female": {"top": "suit", "bottom": "suit", "shoes": "formal"}},
+  "police_officer": {"male": {"top": "police_uniform", "bottom": "police_uniform", "shoes": "police_uniform"}, "female": {"top": "police_uniform", "bottom": "police_uniform", "shoes": "police_uniform"}},
+  "business": {"male": {"top": "suit", "bottom": "suit", "shoes": "formal"}, "female": {"top": "suit", "bottom": "suit", "shoes": "formal"}},
+  "doctor": {"male": {"top": "lab_coat", "bottom": "lab_coat", "shoes": "lab_coat"}, "female": {"top": "lab_coat", "bottom": "trousers", "shoes": "formal"}},
+  "nurse": {"male": {"top": "scrubs", "bottom": "scrubs", "shoes": "scrubs"}, "female": {"top": "scrubs", "bottom": "scrubs", "shoes": "scrubs"}},
+  "police": {"male": {"top": "police_uniform", "bottom": "police_uniform", "shoes": "police_uniform"}, "female": {"top": "police_uniform", "bottom": "police_uniform", "shoes": "police_uniform"}},
+  "security": {"male": {"top": "security_uniform", "bottom": "security_uniform", "shoes": "security_uniform"}, "female": {"top": "security_uniform", "bottom": "security_uniform", "shoes": "security_uniform"}},
+  "pilot": {"male": {"top": "pilot_uniform", "bottom": "pilot_uniform", "shoes": "pilot_uniform"}, "female": {"top": "suit", "bottom": "suit", "shoes": "formal"}},
+  "casual": {"male": {"top": "hoodie", "bottom": "jeans", "shoes": "sneakers"}, "female": {"top": "hoodie", "bottom": {"item": "track_pants", "color": "black"}, "shoes": "sneakers"}},
+  "worker": {"male": {"top": "denim_shirt", "bottom": "jeans", "shoes": "boots"}, "female": {"top": "tshirt", "bottom": "jeans", "shoes": "boots"}}}
+}

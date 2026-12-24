@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{NAME}} character</title>
+<meta name="claude:search" content="Interactive 3D viewer for {{NAME}}, a realistic rigged character ({{SUBTITLE}}). Play gestures, change facial expressions, rotate, zoom, switch camera angles, adjust speed, loop, show the skeleton and export the GLB. Character viewer, animation tester, Three.js model.">
+<style>
+:root{color-scheme:light;--ink:#1d1a18;--soft:#625b55;--panel:#f6f3ef;--line:#d9d2ca;--denim:#2c5f97;--stage:#a89f96}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--panel);color:var(--ink);font:16px/1.45 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit;background:#fff;border:1px solid var(--line);border-radius:8px;min-height:44px;padding:0 12px;cursor:pointer}
+button:hover{border-color:var(--soft)}button:focus-visible,input:focus-visible,summary:focus-visible,canvas:focus-visible{outline:3px solid var(--denim);outline-offset:2px}
+button[aria-pressed=true]{background:var(--denim);border-color:var(--denim);color:#fff}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700&display=swap">
+</head><body>
+<style>
+#app{display:grid;grid-template-columns:minmax(0,1fr) 340px;height:100vh;height:100dvh}
+#stage{position:relative;overflow:hidden;background:radial-gradient(90% 75% at 50% 38%,#c9c1b8 0,#aba299 52%,#857c74 100%);touch-action:none}
+#stage canvas{display:block;position:absolute;inset:0;width:100%!important;height:100%!important}
+#load{position:absolute;inset:0;display:grid;place-content:center;gap:12px;text-align:center;padding:24px}
+#load div{width:min(260px,60vw);height:6px;border-radius:3px;background:#0002;overflow:hidden;margin:auto}#load i{display:block;height:100%;width:0;background:var(--ink)}
+.views{position:absolute;left:14px;top:14px;display:flex;flex-wrap:wrap;gap:6px;max-width:calc(100% - 28px)}
+.views button,.zoom button{background:#fffc;border-color:#fff8;font-size:15px}
+.views button[aria-pressed=true],.zoom button[aria-pressed=true]{background:var(--ink);border-color:var(--ink)}
+.zoom{position:absolute;right:14px;bottom:14px;display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end;max-width:calc(100% - 28px)}
+#say{position:absolute;left:14px;bottom:18px;margin:0;font-size:14px;color:#211d1a}
+</style>
+<main id="app"><section id="stage" aria-label="3D stage">
+<div id="load"><strong id="lt">Loading {{NAME}}</strong><div><i id="lb"></i></div></div>
+<div class="views" id="views"></div>
+<p id="say"></p>
+<div class="zoom"><button id="zin" aria-label="Zoom in">Zoom in</button><button id="zout" aria-label="Zoom out">Zoom out</button><button id="full">Fullscreen</button></div>
+</section>
+<style>
+#side{overflow-y:auto;border-left:1px solid var(--line);padding:18px 18px 24px;display:grid;gap:16px;align-content:start}
+h1{font-size:34px;line-height:1.05;margin:0;font-weight:700;letter-spacing:-.01em}#side p{margin:4px 0 0;color:var(--soft);font-size:15px}
+h2{font-size:15px;margin:0 0 8px;font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.grid button{padding:4px 5px;font-size:14px;line-height:1.15}#anims{display:grid;gap:12px}#anims h2{margin-bottom:6px}
+.row{display:flex;gap:6px}.row button{flex:1;font-size:15px;padding:0 6px}
+label{display:flex;justify-content:space-between;font-size:14px;color:var(--soft)}label b{color:var(--ink);font-variant-numeric:tabular-nums}
+input[type=range]{width:100%;height:32px;margin:0;accent-color:var(--denim);display:block}
+#test{width:100%;background:var(--ink);color:#fff;border-color:var(--ink);font-weight:600}
+#steps{list-style:none;margin:10px 0 0;padding:0;display:flex;gap:2px;height:8px}#steps li{background:var(--line);border-radius:2px;overflow:hidden}#steps i{display:block;height:100%;width:0;background:var(--denim)}
+#now{min-height:21px}
+details{font-size:14px;color:var(--soft)}summary{cursor:pointer;min-height:32px;color:var(--ink)}
+@media(max-width:800px){#app{display:block;height:auto}#stage{height:62vh;height:62svh;position:sticky;top:0;z-index:1}#side{border:0;border-top:1px solid var(--line);position:relative;overflow:visible}.views button,.zoom button{padding:0 9px;font-size:14px;min-height:40px}#say{display:none}}
+#app.fill{grid-template-columns:minmax(0,1fr) 0}#app.fill #side{display:none}#app.fill #stage{height:100vh;height:100dvh}
+</style>
+<aside id="side">
+<header style="order:-2"><h1>{{NAME}}</h1><p>{{SUBTITLE}}</p><p id="tech"></p></header>
+<section id="anims"></section>
+<section><h2>Facial expression</h2><div class="grid" id="faces"></div></section>
+<section style="order:-1"><div class="row"><button id="play">Pause</button><button id="again">Restart</button><button id="loop" aria-pressed="true" title="Repeats the selected gesture. Turning, sitting and standing up always play once.">Loop</button><button id="reset">Reset</button></div>
+<div style="margin-top:12px"><label for="scrub"><span id="cn">Idle</span><b id="ct">0.0 s</b></label><input id="scrub" type="range" min="0" max="1" step="0.001" value="0">
+<label for="speed"><span>Speed</span><b id="sv">1.00×</b></label><input id="speed" type="range" min="0.25" max="2" step="0.05" value="1"></div></section>
+<section><button id="test">Play every gesture</button><ol id="steps" aria-hidden="true"></ol><p id="now" role="status"></p></section>
+<section><div class="row"><button id="spin" aria-pressed="false">Turntable</button><button id="bones" aria-pressed="false">Skeleton</button><button id="export" hidden>Export GLB</button></div></section>
+<details><summary>Model source and licence</summary><p>Character ID: <b id="cid"></b>. Model, rig and motion capture are derived from Microsoft Rocketbox.</p>
+<p>MIT License. Copyright (c) 2020 Microsoft. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.</p></details>
+</aside></main>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+<script type="module" src="viewer.js"></script>
+</body></html>

@@ -1,0 +1,19 @@
+{
+ "name": "New Character",
+ "gender": "female",
+ "age": 25,
+ "role": "student",
+ "body_type": "average",
+ "height_cm": 165,
+ "skin_tone": "medium_brown",
+ "eyes": "dark_brown",
+ "face": {"jaw": 0, "cheeks": 0, "nose": 0, "lips": 0},
+ "hair": {"style": "ponytail", "color": "black"},
+ "outfit": {"top": {"item": "tshirt", "color": "teal"}, "bottom": {"item": "jeans"}, "shoes": {"item": "sneakers", "color": "white"}},
+ "accessories": [],
+ "personality": "friendly",
+ "visual_style": "photorealistic",
+ "look": null,
+ "gestures": {"package": "standard", "add": [], "remove": []},
+ "custom_gestures": {}
+}

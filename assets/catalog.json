@@ -1,0 +1,856 @@
+{
+ "_about": "Base models from Microsoft Rocketbox. heads: selectable faces; tops/bottoms/shoes: garments; bodies: which skin is bare on that body. prints: texture areas (800-unit grid) with a logo that plain, recoloured tops drop.",
+ "heads": {
+  "Male_Adult_01": {
+   "gender": "male",
+   "hair": [
+    "messy",
+    "fringe",
+    "medium"
+   ],
+   "age": [
+    18,
+    27
+   ],
+   "beard": "none",
+   "rank": 0
+  },
+  "Male_Adult_10": {
+   "gender": "male",
+   "hair": [
+    "spiky",
+    "swept",
+    "quiff"
+   ],
+   "age": [
+    18,
+    28
+   ],
+   "beard": "none",
+   "rank": 1
+  },
+  "Business_Male_06": {
+   "gender": "male",
+   "hair": [
+    "short",
+    "crew_cut",
+    "neat"
+   ],
+   "age": [
+    22,
+    36
+   ],
+   "beard": "none",
+   "rank": 0
+  },
+  "Medical_Male_01": {
+   "gender": "male",
+   "hair": [
+    "side_part",
+    "medium_wavy"
+   ],
+   "age": [
+    24,
+    36
+   ],
+   "beard": "goatee",
+   "rank": 2
+  },
+  "Male_Adult_02": {
+   "gender": "male",
+   "hair": [
+    "curly",
+    "wavy"
+   ],
+   "age": [
+    24,
+    38
+   ],
+   "beard": "none",
+   "rank": 2
+  },
+  "Male_Adult_04": {
+   "gender": "male",
+   "hair": [
+    "afro"
+   ],
+   "age": [
+    20,
+    32
+   ],
+   "beard": "beard",
+   "rank": 4
+  },
+  "Business_Male_02": {
+   "gender": "male",
+   "hair": [
+    "short_spiky",
+    "textured"
+   ],
+   "age": [
+    22,
+    34
+   ],
+   "beard": "none",
+   "rank": 3
+  },
+  "Business_Male_05": {
+   "gender": "male",
+   "hair": [
+    "buzz_cut",
+    "very_short"
+   ],
+   "age": [
+    24,
+    38
+   ],
+   "beard": "goatee",
+   "rank": 2
+  },
+  "Male_Adult_08": {
+   "gender": "male",
+   "hair": [
+    "short_back",
+    "slicked"
+   ],
+   "age": [
+    28,
+    42
+   ],
+   "beard": "none",
+   "rank": 2
+  },
+  "Male_Adult_12": {
+   "gender": "male",
+   "hair": [
+    "cropped"
+   ],
+   "age": [
+    24,
+    40
+   ],
+   "beard": "none",
+   "rank": 3
+  },
+  "Male_Adult_20": {
+   "gender": "male",
+   "hair": [
+    "short_dark"
+   ],
+   "age": [
+    24,
+    38
+   ],
+   "beard": "none",
+   "rank": 3
+  },
+  "Business_Male_07": {
+   "gender": "male",
+   "hair": [
+    "bald"
+   ],
+   "age": [
+    40,
+    60
+   ],
+   "beard": "none",
+   "rank": 2
+  },
+  "Male_Adult_05": {
+   "gender": "male",
+   "hair": [
+    "grey_short"
+   ],
+   "age": [
+    50,
+    68
+   ],
+   "beard": "full",
+   "rank": 2
+  },
+  "Male_Adult_03": {
+   "gender": "male",
+   "hair": [
+    "senior_short",
+    "receding"
+   ],
+   "age": [
+    55,
+    75
+   ],
+   "beard": "none",
+   "rank": 0
+  },
+  "Male_Adult_16": {
+   "gender": "male",
+   "hair": [
+    "flat_top"
+   ],
+   "age": [
+    19,
+    30
+   ],
+   "beard": "none",
+   "rank": 5
+  },
+  "Medical_Female_02": {
+   "gender": "female",
+   "hair": [
+    "ponytail",
+    "high_ponytail"
+   ],
+   "age": [
+    21,
+    34
+   ],
+   "beard": "none",
+   "rank": 0
+  },
+  "Female_Adult_08": {
+   "gender": "female",
+   "hair": [
+    "long_straight",
+    "long"
+   ],
+   "age": [
+    18,
+    30
+   ],
+   "beard": "none",
+   "rank": 0
+  },
+  "Female_Adult_05": {
+   "gender": "female",
+   "hair": [
+    "bob",
+    "chin_length"
+   ],
+   "age": [
+    22,
+    36
+   ],
+   "beard": "none",
+   "rank": 1
+  },
+  "Female_Adult_03": {
+   "gender": "female",
+   "hair": [
+    "shoulder_length",
+    "layered"
+   ],
+   "age": [
+    19,
+    30
+   ],
+   "beard": "none",
+   "rank": 2
+  },
+  "Medical_Female_01": {
+   "gender": "female",
+   "hair": [
+    "bun"
+   ],
+   "age": [
+    22,
+    36
+   ],
+   "beard": "none",
+   "rank": 1
+  },
+  "Female_Party_02": {
+   "gender": "female",
+   "hair": [
+    "curly",
+    "afro"
+   ],
+   "age": [
+    21,
+    34
+   ],
+   "beard": "none",
+   "rank": 3
+  },
+  "Sports_Female_02": {
+   "gender": "female",
+   "hair": [
+    "updo",
+    "short_back"
+   ],
+   "age": [
+    18,
+    30
+   ],
+   "beard": "none",
+   "rank": 3
+  },
+  "Female_Adult_15": {
+   "gender": "female",
+   "hair": [
+    "long_wavy"
+   ],
+   "age": [
+    24,
+    40
+   ],
+   "beard": "none",
+   "rank": 2
+  },
+  "Female_Adult_02": {
+   "gender": "female",
+   "hair": [
+    "mature_ponytail"
+   ],
+   "age": [
+    40,
+    58
+   ],
+   "beard": "none",
+   "rank": 0
+  },
+  "Business_Female_03": {
+   "gender": "female",
+   "hair": [
+    "short_layered"
+   ],
+   "age": [
+    36,
+    52
+   ],
+   "beard": "none",
+   "rank": 1
+  },
+  "Business_Female_04": {
+   "gender": "female",
+   "hair": [
+    "sleek_ponytail",
+    "low_ponytail"
+   ],
+   "age": [
+    24,
+    38
+   ],
+   "beard": "none",
+   "rank": 2
+  },
+  "Business_Female_01": {
+   "gender": "female",
+   "hair": [
+    "short",
+    "cropped"
+   ],
+   "age": [
+    24,
+    38
+   ],
+   "beard": "none",
+   "rank": 2
+  }
+ },
+ "tops": {
+  "Male_Adult_16": {
+   "gender": "male",
+   "types": [
+    "tshirt",
+    "tee"
+   ]
+  },
+  "Male_Adult_06": {
+   "gender": "male",
+   "types": [
+    "henley",
+    "long_sleeve"
+   ]
+  },
+  "Male_Adult_02": {
+   "gender": "male",
+   "types": [
+    "sweater",
+    "jumper"
+   ]
+  },
+  "Business_Male_06": {
+   "gender": "male",
+   "types": [
+    "shirt",
+    "formal_shirt"
+   ]
+  },
+  "Male_Adult_01": {
+   "gender": "male",
+   "types": [
+    "polo"
+   ]
+  },
+  "Male_Adult_20": {
+   "gender": "male",
+   "types": [
+    "hoodie",
+    "sweatshirt"
+   ]
+  },
+  "Male_Adult_10": {
+   "gender": "male",
+   "types": [
+    "track_jacket",
+    "jacket"
+   ]
+  },
+  "Male_Adult_12": {
+   "gender": "male",
+   "types": [
+    "denim_jacket"
+   ]
+  },
+  "Wood_Male_01": {
+   "gender": "male",
+   "types": [
+    "denim_shirt",
+    "casual_shirt"
+   ]
+  },
+  "Business_Male_01": {
+   "gender": "male",
+   "types": [
+    "suit"
+   ]
+  },
+  "Medical_Male_01": {
+   "gender": "male",
+   "types": [
+    "lab_coat"
+   ]
+  },
+  "Medical_Male_04": {
+   "gender": "male",
+   "types": [
+    "scrubs"
+   ]
+  },
+  "Police_Male_01": {
+   "gender": "male",
+   "types": [
+    "police_uniform"
+   ]
+  },
+  "Security_Male_01": {
+   "gender": "male",
+   "types": [
+    "security_uniform"
+   ]
+  },
+  "Pilot_Male_01": {
+   "gender": "male",
+   "types": [
+    "pilot_uniform"
+   ]
+  },
+  "Female_Adult_08": {
+   "gender": "female",
+   "types": [
+    "tshirt",
+    "tee"
+   ]
+  },
+  "Female_Adult_12": {
+   "gender": "female",
+   "types": [
+    "hoodie",
+    "jacket",
+    "zip_jacket"
+   ]
+  },
+  "Female_Adult_09": {
+   "gender": "female",
+   "types": [
+    "cardigan"
+   ]
+  },
+  "Female_Adult_05": {
+   "gender": "female",
+   "types": [
+    "blazer"
+   ]
+  },
+  "Female_Adult_01": {
+   "gender": "female",
+   "types": [
+    "shirt",
+    "blouse"
+   ]
+  },
+  "Business_Female_01": {
+   "gender": "female",
+   "types": [
+    "suit"
+   ]
+  },
+  "Medical_Female_02": {
+   "gender": "female",
+   "types": [
+    "lab_coat"
+   ]
+  },
+  "Medical_Female_01": {
+   "gender": "female",
+   "types": [
+    "scrubs"
+   ]
+  },
+  "Sports_Female_02": {
+   "gender": "female",
+   "types": [
+    "tank_top",
+    "sportswear"
+   ]
+  },
+  "Police_Female_01": {
+   "gender": "female",
+   "types": [
+    "police_uniform"
+   ]
+  },
+  "Security_Female_01": {
+   "gender": "female",
+   "types": [
+    "security_uniform"
+   ]
+  },
+  "Female_Adult_14": {
+   "gender": "female",
+   "types": [
+    "wrap_sweater",
+    "sweater"
+   ]
+  }
+ },
+ "bottoms": {
+  "Male_Adult_16": {
+   "gender": "male",
+   "types": [
+    "jeans"
+   ]
+  },
+  "Business_Male_06": {
+   "gender": "male",
+   "types": [
+    "trousers",
+    "formal_trousers"
+   ]
+  },
+  "Male_Adult_02": {
+   "gender": "male",
+   "types": [
+    "chinos",
+    "cotton_trousers"
+   ]
+  },
+  "Male_Adult_01": {
+   "gender": "male",
+   "types": [
+    "shorts"
+   ]
+  },
+  "Male_Adult_10": {
+   "gender": "male",
+   "types": [
+    "track_pants"
+   ]
+  },
+  "Business_Male_01": {
+   "gender": "male",
+   "types": [
+    "suit"
+   ]
+  },
+  "Medical_Male_01": {
+   "gender": "male",
+   "types": [
+    "lab_coat"
+   ]
+  },
+  "Medical_Male_04": {
+   "gender": "male",
+   "types": [
+    "scrubs"
+   ]
+  },
+  "Police_Male_01": {
+   "gender": "male",
+   "types": [
+    "police_uniform"
+   ]
+  },
+  "Security_Male_01": {
+   "gender": "male",
+   "types": [
+    "security_uniform"
+   ]
+  },
+  "Pilot_Male_01": {
+   "gender": "male",
+   "types": [
+    "pilot_uniform"
+   ]
+  },
+  "Female_Adult_08": {
+   "gender": "female",
+   "types": [
+    "jeans"
+   ]
+  },
+  "Sports_Female_02": {
+   "gender": "female",
+   "types": [
+    "track_pants",
+    "cargo"
+   ]
+  },
+  "Female_Adult_09": {
+   "gender": "female",
+   "types": [
+    "trousers"
+   ]
+  },
+  "Business_Female_01": {
+   "gender": "female",
+   "types": [
+    "suit",
+    "formal_trousers"
+   ]
+  },
+  "Medical_Female_02": {
+   "gender": "female",
+   "types": [
+    "lab_coat"
+   ]
+  },
+  "Female_Adult_12": {
+   "gender": "female",
+   "types": [
+    "shorts"
+   ]
+  },
+  "Medical_Female_01": {
+   "gender": "female",
+   "types": [
+    "scrubs"
+   ]
+  },
+  "Police_Female_01": {
+   "gender": "female",
+   "types": [
+    "police_uniform"
+   ]
+  },
+  "Security_Female_01": {
+   "gender": "female",
+   "types": [
+    "security_uniform"
+   ]
+  }
+ },
+ "shoes": {
+  "Male_Adult_16": {
+   "gender": "male",
+   "types": [
+    "sneakers"
+   ]
+  },
+  "Male_Adult_01": {
+   "gender": "male",
+   "types": [
+    "canvas_shoes"
+   ]
+  },
+  "Business_Male_06": {
+   "gender": "male",
+   "types": [
+    "formal"
+   ]
+  },
+  "Male_Adult_02": {
+   "gender": "male",
+   "types": [
+    "casual_shoes",
+    "leather_shoes"
+   ]
+  },
+  "Wood_Male_01": {
+   "gender": "male",
+   "types": [
+    "boots",
+    "work_boots"
+   ]
+  },
+  "Business_Male_01": {
+   "gender": "male",
+   "types": [
+    "suit"
+   ]
+  },
+  "Medical_Male_01": {
+   "gender": "male",
+   "types": [
+    "lab_coat"
+   ]
+  },
+  "Medical_Male_04": {
+   "gender": "male",
+   "types": [
+    "scrubs"
+   ]
+  },
+  "Police_Male_01": {
+   "gender": "male",
+   "types": [
+    "police_uniform"
+   ]
+  },
+  "Security_Male_01": {
+   "gender": "male",
+   "types": [
+    "security_uniform"
+   ]
+  },
+  "Pilot_Male_01": {
+   "gender": "male",
+   "types": [
+    "pilot_uniform"
+   ]
+  },
+  "Sports_Female_02": {
+   "gender": "female",
+   "types": [
+    "sneakers"
+   ]
+  },
+  "Female_Adult_09": {
+   "gender": "female",
+   "types": [
+    "flats"
+   ]
+  },
+  "Business_Female_01": {
+   "gender": "female",
+   "types": [
+    "formal",
+    "suit"
+   ]
+  },
+  "Medical_Female_02": {
+   "gender": "female",
+   "types": [
+    "lab_coat"
+   ]
+  },
+  "Female_Adult_08": {
+   "gender": "female",
+   "types": [
+    "boots",
+    "ankle_boots"
+   ]
+  },
+  "Female_Adult_12": {
+   "gender": "female",
+   "types": [
+    "skate_shoes"
+   ]
+  },
+  "Medical_Female_01": {
+   "gender": "female",
+   "types": [
+    "scrubs"
+   ]
+  },
+  "Police_Female_01": {
+   "gender": "female",
+   "types": [
+    "police_uniform"
+   ]
+  },
+  "Security_Female_01": {
+   "gender": "female",
+   "types": [
+    "security_uniform"
+   ]
+  }
+ },
+ "bodies": {
+  "Male_Adult_16": [
+   "short_sleeves"
+  ],
+  "Male_Adult_02": [
+   "open_neck"
+  ],
+  "Male_Adult_01": [
+   "short_sleeves",
+   "bare_legs"
+  ],
+  "Medical_Male_04": [
+   "short_sleeves"
+  ],
+  "Female_Adult_08": [
+   "short_sleeves"
+  ],
+  "Female_Adult_12": [
+   "bare_legs",
+   "open_neck"
+  ],
+  "Female_Adult_09": [
+   "open_neck"
+  ],
+  "Female_Adult_05": [
+   "open_neck"
+  ],
+  "Female_Adult_01": [
+   "short_sleeves",
+   "open_neck"
+  ],
+  "Medical_Female_02": [
+   "open_neck"
+  ],
+  "Medical_Female_01": [
+   "short_sleeves",
+   "open_neck"
+  ],
+  "Sports_Female_02": [
+   "sleeveless",
+   "open_neck"
+  ],
+  "Female_Adult_14": [
+   "open_neck"
+  ]
+ },
+ "prints": {
+  "Male_Adult_16": [
+   [
+    334,
+    414,
+    466,
+    598
+   ],
+   [
+    380,
+    318,
+    420,
+    364
+   ]
+  ],
+  "Female_Adult_08": [
+   [
+    338,
+    382,
+    462,
+    498
+   ]
+  ],
+  "Female_Adult_12": [
+   [
+    415,
+    445,
+    490,
+    515
+   ]
+  ]
+ }
+}

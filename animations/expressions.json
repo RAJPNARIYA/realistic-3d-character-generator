@@ -1,0 +1,20 @@
+{
+  "_about": "Named facial expressions. Keys are face shapes; a name without Left/Right drives both sides. Values 0..1. Add your own freely.",
+  "neutral":   {"mouthSmile": 0.10},
+  "relaxed":   {"mouthSmile": 0.24, "browInnerUp": 0.12, "cheekSquint": 0.12},
+  "happy":     {"mouthSmileWide": 0.85, "mouthSmile": 0.5, "mouthDimple": 0.35, "cheekSquint": 0.62, "eyeSquint": 0.28, "browInnerUp": 0.10, "browOuterUp": 0.12, "jawOpen": 0.10, "mouthUpperUp": 0.16},
+  "laughing":  {"mouthSmileWide": 0.85, "mouthSmile": 0.45, "cheekSquint": 0.9, "eyeSquint": 0.5, "jawOpen": 0.42, "mouthUpperUp": 0.34, "mouthDimple": 0.3, "browInnerUp": 0.2},
+  "sad":       {"browInnerUp": 0.95, "mouthFrown": 0.75, "browDown": 0.10, "eyeSquint": 0.18, "eyeBlink": 0.18, "mouthShrugLower": 0.35, "eyeLookDown": 0.25},
+  "crying":    {"browInnerUp": 1.0, "browDown": 0.35, "eyeSquint": 0.75, "eyeBlink": 0.45, "cheekSquint": 0.7, "mouthFrown": 0.85, "mouthStretch": 0.5, "jawOpen": 0.16, "mouthLowerDown": 0.35, "noseSneer": 0.35},
+  "angry":     {"browDown": 1.0, "noseSneer": 0.55, "eyeSquint": 0.35, "eyeWide": 0.20, "mouthFrown": 0.45, "mouthPress": 0.35, "mouthShrugUpper": 0.2, "jawForward": 0.3},
+  "scared":    {"eyeWide": 1.0, "browInnerUp": 0.95, "browOuterUp": 0.25, "mouthStretch": 0.75, "jawOpen": 0.24, "mouthFrown": 0.35, "mouthLowerDown": 0.30},
+  "surprised": {"eyeWide": 1.0, "browInnerUp": 0.9, "browOuterUp": 1.0, "jawOpen": 0.55, "mouthFunnel": 0.28},
+  "shocked":   {"eyeWide": 1.0, "browInnerUp": 1.0, "browOuterUp": 0.8, "jawOpen": 0.85, "mouthStretch": 0.15},
+  "confused":  {"browDownLeft": 0.65, "browOuterUpRight": 0.9, "browInnerUp": 0.25, "mouthPucker": 0.25, "mouthFrown": 0.25, "eyeSquintLeft": 0.35},
+  "nervous":   {"browInnerUp": 0.65, "eyeWide": 0.35, "mouthPress": 0.45, "mouthStretch": 0.30, "mouthRollLower": 0.35},
+  "thinking":  {"browDownRight": 0.35, "browOuterUpLeft": 0.45, "mouthPucker": 0.30, "eyeLookUp": 0.35, "eyeSquint": 0.15},
+  "confident": {"mouthSmileRight": 0.55, "mouthSmileLeft": 0.25, "browOuterUp": 0.15, "eyeSquint": 0.18, "jawForward": 0.1},
+  "sinister":  {"browDown": 0.75, "mouthSmileWide": 0.75, "mouthSmile": 0.4, "eyeWide": 0.55, "cheekSquint": 0.2, "mouthUpperUp": 0.15},
+  "disgusted": {"noseSneer": 0.9, "mouthUpperUp": 0.55, "browDown": 0.5, "eyeSquint": 0.4, "mouthFrown": 0.35},
+  "focused":   {"browDown": 0.18, "eyeSquint": 0.12, "jawOpen": 0.16}
+}

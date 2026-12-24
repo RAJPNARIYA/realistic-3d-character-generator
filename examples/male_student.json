@@ -1,0 +1,31 @@
+{
+ "name": "Aarav",
+ "gender": "male",
+ "age": 21,
+ "role": "student",
+ "body_type": "average",
+ "height_cm": 178,
+ "skin_tone": "medium_brown",
+ "hair": {
+  "style": "messy",
+  "color": "black"
+ },
+ "outfit": {
+  "top": {
+   "item": "tshirt",
+   "color": "white"
+  },
+  "bottom": {
+   "item": "jeans"
+  },
+  "shoes": {
+   "item": "sneakers",
+   "color": "white"
+  }
+ },
+ "accessories": [
+  "backpack"
+ ],
+ "personality": "friendly",
+ "gestures": "standard"
+}
