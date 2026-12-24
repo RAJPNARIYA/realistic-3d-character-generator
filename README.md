@@ -4,8 +4,21 @@ A Claude Skill that builds realistic, rigged, animated 3D people for story video
 
 ## Install
 
-1. In Claude, open Customize, then Skills, and upload this package (the `.skill` file is an ordinary ZIP; rename it to `.zip` if your screen asks for one).
-2. Code execution must be on, with network access to `github.com` and `registry.npmjs.org`. The base models are fetched from Microsoft's public repository the first time each one is used.
+**Claude app**
+
+1. Download [`realistic-3d-character-generator.zip`](https://github.com/RAJPNARIYA/realistic-3d-character-generator/raw/main/realistic-3d-character-generator.zip). Do not unzip it.
+2. In Claude, open your skills settings and upload that ZIP.
+3. Make sure code execution is on, with network access to `github.com`, `registry.npmjs.org` and the Python package index.
+
+Use the ZIP linked above, not GitHub's **Code > Download ZIP**. That one names its folder `realistic-3d-character-generator-main`, which does not match the skill's name. If you already have it, rename the folder to `realistic-3d-character-generator` and zip it again before uploading.
+
+**Claude Code**
+
+```bash
+git clone https://github.com/RAJPNARIYA/realistic-3d-character-generator.git ~/.claude/skills/realistic-3d-character-generator
+```
+
+It also needs Git and Node 18 or newer. The base models are fetched from Microsoft's public repository the first time each one is used.
 
 ## Use
 
@@ -47,13 +60,3 @@ python3 scripts/character.py build examples/male_student.json --out characters
 This skill: MIT License, Copyright (c) 2026 RAJPNARIYA (`LICENSE`).
 
 Base models and motion capture: Microsoft Rocketbox, MIT License, Copyright (c) 2020 Microsoft (`assets/LICENSE-Rocketbox-MIT.md`). Keep that notice with any character file you pass on.
-
-## Install as a Claude skill
-
-**Claude Code:**
-
-```bash
-git clone https://github.com/RAJPNARIYA/realistic-3d-character-generator.git ~/.claude/skills/realistic-3d-character-generator
-```
-
-**Claude app:** download this repository as a ZIP, and upload it as a skill in your settings.
